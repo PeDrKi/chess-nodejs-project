@@ -4,13 +4,13 @@ import { Server } from "socket.io";
 import dotenv from "dotenv";
 import mongoose from "mongoose";
 
-import Room from "../models/Room.js";
-import User from "../models/User.js";
-import Game from "../models/Game.js";
-import PlayerStats from "../models/PlayerStats.js";
-import EloHistory from "../models/EloHistory.js";
-import MatchHistory from "../models/MatchHistory.js";
-import WinRateByColor from "../models/WinRateByColor.js";
+import Room from "./models/Room.js";
+import User from "./models/User.js";
+import Game from "./models/Game.js";
+import PlayerStats from "./models/PlayerStats.js";
+import EloHistory from "./models/EloHistory.js";
+import MatchHistory from "./models/MatchHistory.js";
+import WinRateByColor from "./models/WinRateByColor.js";
 
 dotenv.config({ path: ".env.local" });
 
